@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Personal Vault</string>
+    <string name="nav_tasks_habits">Tasks &amp; Habits</string>
+    <string name="nav_money">Money</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_diary">Diary</string>
+</resources>
+

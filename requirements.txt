@@ -1,0 +1,48 @@
+# Personal Vault (Partneroh) - Requirements
+#
+# NOTE: This is NOT a Python project!
+# Personal Vault is a native 100% offline Android app built with Kotlin,
+# Jetpack Compose, Room, and Gradle. There are NO Python / pip packages
+# to install, so this file intentionally contains only comments (safe if
+# accidentally passed to `pip install -r requirements.txt`).
+#
+# ----------------------------------------------------------------------
+# End-User Requirements (Android Device)
+# ----------------------------------------------------------------------
+# - Android 8.0 Oreo (API 26) or newer (target: Android 14 / API 34)
+# - Android 9.0 Pie (API 28) or newer if using Passcode & Biometric Lock
+# - Optional permissions for full alarm & reminder reliability:
+#     * Notifications (Android 13+)
+#     * Exact Alarms (Android 12+)
+#     * Full-Screen Alerts (Android 14+)
+# - No internet connection or account required (no INTERNET permission)
+#
+# ----------------------------------------------------------------------
+# Build / Toolchain Requirements (managed by Gradle, NOT pip)
+# See: gradle/libs.versions.toml and app/build.gradle.kts
+# ----------------------------------------------------------------------
+# - JDK 17 (sourceCompatibility / targetCompatibility / jvmTarget = 17)
+# - Gradle Wrapper 8.10.2
+# - Android SDK: compileSdk 34, targetSdk 34, minSdk 26
+# - Android Gradle Plugin (AGP): 8.5.2
+# - Kotlin: 2.0.21
+# - KSP: 2.0.21-1.0.28
+#
+# Android Libraries (resolved automatically by Gradle):
+# - androidx.core:core-ktx==1.13.1
+# - androidx.lifecycle:lifecycle-runtime-ktx==2.8.6
+# - androidx.lifecycle:lifecycle-runtime-compose==2.8.6
+# - androidx.lifecycle:lifecycle-viewmodel-compose==2.8.6
+# - androidx.activity:activity-compose==1.9.3
+# - androidx.compose:compose-bom==2024.10.00
+#     * androidx.compose.ui:ui
+#     * androidx.compose.ui:ui-graphics
+#     * androidx.compose.ui:ui-tooling-preview
+#     * androidx.compose.material3:material3
+# - androidx.navigation:navigation-compose==2.8.3
+# - androidx.room:room-runtime==2.6.1
+# - androidx.room:room-ktx==2.6.1
+# - androidx.room:room-compiler==2.6.1 (KSP)
+#
+# Test Libraries:
+# - junit:junit==4.13.2
